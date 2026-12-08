@@ -599,7 +599,7 @@ issue.setCertificatePublisher(certificateVcProvider);
 VcStatusProtocol status = new VcStatusProtocolImpl(vcStatusDataProvider, storageProvider);
 ```
 
-`IssueVcProtocolImpl`은 `generateIssueProfile`, `issueVc`, `issueVcFromProxy`에서 `CertificateVcProvider`가 필요하므로, 이 함수들을 부르기 전에 `IssueVcProtocolImpl#setCertificatePublisher`로 설정합니다. `Sdk*` 클래스는 [4. 데이터 모델](#4-데이터-모델)을 참고하세요. 요청·응답 DTO는 `source/did-issuer-sdk/src/main/java/org/omnione/did/sdk/issuer/model/dto/`에 있습니다.
+`IssueVcProtocolImpl`은 `generateIssueProfile`, `issueVc`, `issueVcFromProxy`에서 `CertificateVcProvider`가 필요하므로, 이 함수들을 부르기 전에 `IssueVcProtocolImpl#setCertificatePublisher`로 설정합니다. `Sdk*` 클래스는 [4. 데이터 모델](#4-데이터-모델)을 참고하세요. 요청·응답 DTO는 `source/did-issuer-sdk-server/src/main/java/org/omnione/did/sdk/issuer/model/dto/`에 있습니다.
 
 모든 Provider에 공통인 규칙입니다.
 

@@ -38,20 +38,20 @@ did-issuer-sdk-server
 | Path | Description |
 | --- | --- |
 | `docs/api` | Java protocol API and SDK error reference |
-| `source/did-issuer-sdk` | Gradle library project and OpenDID dependencies |
+| `source/did-issuer-sdk-server` | Gradle library project and OpenDID dependencies |
 
 ## Build and use
 
 Build the SDK with JDK 21:
 
 ```bash
-cd source/did-issuer-sdk
+cd source/did-issuer-sdk-server
 ./gradlew clean build
 ```
 
-The output is `build/libs/did-issuer-sdk-3.0.0.jar`. To update a sibling `did-issuer-server` checkout, copy this JAR into its `source/did-issuer-server/libs/` directory. The server also needs the OpenDID dependency JARs used by the SDK, including `did-common-sdk-server-3.0.0.jar`.
+The output is `build/libs/did-issuer-sdk-server-3.0.0.jar`. To update a sibling `did-issuer-server` checkout, copy this JAR into its `source/did-issuer-server/libs/` directory. The server also needs the OpenDID dependency JARs used by the SDK, including `did-common-sdk-server-3.0.0.jar`.
 
-For build dependencies and host integration, see the [source project README](source/did-issuer-sdk/README.md).
+For build dependencies and host integration, see the [source project README](source/did-issuer-sdk-server/README.md).
 
 ## API Reference
 

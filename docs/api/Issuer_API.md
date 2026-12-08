@@ -599,7 +599,7 @@ issue.setCertificatePublisher(certificateVcProvider);
 VcStatusProtocol status = new VcStatusProtocolImpl(vcStatusDataProvider, storageProvider);
 ```
 
-`IssueVcProtocolImpl` needs a `CertificateVcProvider` for `generateIssueProfile`, `issueVc` and `issueVcFromProxy`, so set it with `IssueVcProtocolImpl#setCertificatePublisher` before those calls. The `Sdk*` classes are described in [4. Data models](#4-data-models). Request and response DTOs are in `source/did-issuer-sdk/src/main/java/org/omnione/did/sdk/issuer/model/dto/`.
+`IssueVcProtocolImpl` needs a `CertificateVcProvider` for `generateIssueProfile`, `issueVc` and `issueVcFromProxy`, so set it with `IssueVcProtocolImpl#setCertificatePublisher` before those calls. The `Sdk*` classes are described in [4. Data models](#4-data-models). Request and response DTOs are in `source/did-issuer-sdk-server/src/main/java/org/omnione/did/sdk/issuer/model/dto/`.
 
 Rules for all providers:
 

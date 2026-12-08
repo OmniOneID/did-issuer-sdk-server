@@ -38,20 +38,20 @@ did-issuer-sdk-server
 | 경로 | 설명 |
 | --- | --- |
 | `docs/api` | Java 프로토콜 API 및 SDK 오류 코드 |
-| `source/did-issuer-sdk` | Gradle 라이브러리 프로젝트와 OpenDID 의존 JAR |
+| `source/did-issuer-sdk-server` | Gradle 라이브러리 프로젝트와 OpenDID 의존 JAR |
 
 ## 빌드와 사용
 
 JDK 21에서 빌드합니다.
 
 ```bash
-cd source/did-issuer-sdk
+cd source/did-issuer-sdk-server
 ./gradlew clean build
 ```
 
-결과물은 `build/libs/did-issuer-sdk-3.0.0.jar`입니다. 형제 폴더의 `did-issuer-server`를 갱신할 때 이 JAR을 서버의 `source/did-issuer-server/libs/`에 복사합니다. 서버에는 `did-common-sdk-server-3.0.0.jar` 등 SDK가 사용하는 OpenDID 의존 JAR도 필요합니다.
+결과물은 `build/libs/did-issuer-sdk-server-3.0.0.jar`입니다. 형제 폴더의 `did-issuer-server`를 갱신할 때 이 JAR을 서버의 `source/did-issuer-server/libs/`에 복사합니다. 서버에는 `did-common-sdk-server-3.0.0.jar` 등 SDK가 사용하는 OpenDID 의존 JAR도 필요합니다.
 
-의존성과 Provider 연동 방법은 [소스 프로젝트 README](source/did-issuer-sdk/README_ko.md)를 참고하세요.
+의존성과 Provider 연동 방법은 [소스 프로젝트 README](source/did-issuer-sdk-server/README_ko.md)를 참고하세요.
 
 ## API 문서
 
