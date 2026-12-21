@@ -168,4 +168,4 @@ IssuerSdkErrorCode
 | --- | --- | --- | --- |
 | `SSDKISS99999` | `UNKNOWN_SERVER_ERROR` | An unknown server error. | 500 |
 
-The source of truth is [`IssuerSdkErrorCode.java`](../../source/did-issuer-sdk/src/main/java/org/omnione/did/sdk/issuer/exception/IssuerSdkErrorCode.java).
+The source of truth is [`IssuerSdkErrorCode.java`](../../source/did-issuer-sdk-server/src/main/java/org/omnione/did/sdk/issuer/exception/IssuerSdkErrorCode.java).
