@@ -1,6 +1,6 @@
 # Changelog
 
-## v3.0.0
+## [Released] (v3.0.0)
 
 - Uses `did-common-sdk-server` 3.0.0 and moved `HeaderEntry` into the SDK
 - Extracted the issuer VC issuance and revocation SDK into a standalone Java library repository.
